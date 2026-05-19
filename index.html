@@ -1,0 +1,176 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Frontend Developer Portfolio</title>
+  <meta
+    name="description"
+    content="Портфоліо Frontend Developer: JavaScript, React, Next.js, адаптивна верстка, форми та API."
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <a href="#top" class="logo">Frontend<span>.</span></a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#about">Про мене</a>
+        <a href="#skills">Навички</a>
+        <a href="#projects">Проєкти</a>
+        <a href="#contact">Контакти</a>
+      </nav>
+
+      <button class="btn menu-btn" id="menuBtn" type="button">
+        Меню
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="reveal">
+
+          <h1>
+            Привіт, я
+            <span class="gradient-text">Frontend Developer</span>
+          </h1>
+
+          <p>
+            Створюю сучасні адаптивні сайти на JavaScript, React та Next.js.
+            Працюю з формами, API, мультимовністю.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn primary" href="#projects">
+              Дивитися проєкти
+            </a>
+
+            <a class="btn" href="#contact">
+              Зв'язатися
+            </a>
+          </div>
+        </div>
+
+        <aside class="profile-card reveal">
+          <div class="avatar">JS</div>
+
+          <h2>Junior Frontend Developer</h2>
+
+          <p>
+            У портфоліо є комерційні лендинги та командний навчальний
+            проєкт. Основний фокус — чиста верстка, адаптивний дизайн та
+            робочі форми.
+          </p>
+
+          <div class="stats">
+            <div class="stat">
+              <strong>3</strong>
+              <span>проєкти</span>
+            </div>
+
+            <div class="stat">
+              <strong>2</strong>
+              <span>особисті роботи</span>
+            </div>
+
+            <div class="stat">
+              <strong>1</strong>
+              <span>командний проєкт</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container about-grid">
+        <div class="section-head reveal">
+          <h2>Про мене</h2>
+
+          <p>
+            Junior Front-End Developer з практичними навичками HTML5, CSS3 (Flexbox, Grid, SASS), JavaScript (ES6+) та React. Закінчила курс DanIT з Front-End розробки: створювала SPA на React, працювала з REST API, упростила бізнес-логіку через Redux Toolkit. Мотивована зростати, готова вносити вклад у командні проекти.
+          </p>
+        </div>
+
+        <div class="card reveal">
+          <h3>Що я вмію</h3>
+
+          <ul>
+            <li>Верстати адаптивні лендинги та сторінки.</li>
+            <li>Працювати з JavaScript, React та Next.js.</li>
+            <li>Підключати форми та API routes.</li>
+            <li>Працювати з Git </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>Навички</h2>
+          <p>Технології, з якими я працюю зараз.</p>
+        </div>
+
+        <div class="skills reveal" id="skillsList"></div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>Проєкти</h2>
+          <p>Мої особисті та командні роботи.</p>
+        </div>
+
+        <div class="projects" id="projectsList"></div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <div class="contact reveal">
+          <h2>Готова до нових задач</h2>
+
+          <p>
+            Розглядаю junior frontend позиції, стажування та
+            freelance-проєкти.
+          </p>
+
+<div class="hero-actions" style="justify-content: center;">
+  <a class="btn primary" href="https://t.me/SabinaBarieva" target="_blank">
+    Telegram
+  </a>
+
+  <a
+    class="btn"
+    href="https://github.com/SabinaBarieva"
+    target="_blank"
+  >
+    GitHub
+  </a>
+</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>
+        © <span id="year"></span>
+        Frontend Developer Portfolio.
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
