@@ -39,7 +39,7 @@ const projects = [
     description:
       "Landing page для віконної тематики.",
     tags: ["Frontend", "Landing", "Responsive"],
-    url: "https://www.viknocity.com.ua/"
+    url: "https://window-omega-drab.vercel.app/"
   }
 ];
 
